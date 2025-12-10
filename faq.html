@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <title>HORO AI – FAQ HoroAI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="FAQ ufficiali di HORO AI: scopri come funziona l’assistente per parrucchieri, differenze con ChatGPT, prova gratuita, piani, cancellazione e supporto."
+  />
+
+  <!-- Font Inter -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stili globali -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- Stili specifici FAQ (leggeri) -->
+  <style>
+    .faq-hero {
+      padding-top: 90px;
+      padding-bottom: 40px;
+    }
+
+    .faq-grid {
+      margin-top: 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      border-radius: 16px;
+      background: radial-gradient(circle at top left, rgba(163,125,81,0.18), rgba(0,0,0,0.9));
+      border: 1px solid rgba(255,255,255,0.14);
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      background: transparent;
+      border: none;
+      color: inherit;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-align: left;
+      padding: 14px 16px;
+      cursor: pointer;
+      font-size: 0.96rem;
+      font-weight: 500;
+    }
+
+    .faq-question span {
+      flex: 1;
+      padding-right: 10px;
+    }
+
+    .faq-toggle {
+      font-size: 1.2rem;
+      opacity: 0.8;
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      padding: 0 16px;
+      font-size: 0.9rem;
+      color: var(--grigio-medio);
+      line-height: 1.7;
+      transition: max-height 0.25s ease, padding-bottom 0.25s ease;
+    }
+
+    .faq-item.open .faq-answer {
+      max-height: 400px;
+      padding-bottom: 14px;
+    }
+
+    .faq-item.open .faq-toggle {
+      transform: rotate(180deg);
+    }
+
+    .faq-note {
+      margin-top: 24px;
+      font-size: 0.86rem;
+      color: var(--grigio-medio);
+    }
+
+    .faq-cta-row {
+      margin-top: 26px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    @media (max-width: 640px) {
+      .faq-hero {
+        padding-top: 70px;
+      }
+      .faq-cta-row {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+
+  <main>
+    <!-- HERO FAQ -->
+    <section class="section faq-hero">
+      <div class="section-inner narrow">
+        <p class="hero-eyebrow">FAQ HoroAI</p>
+        <h1>Domande frequenti su HORO AI.</h1>
+        <p class="section-subtitle">
+          Qui trovi le risposte alle domande più comuni su come funziona HORO AI,
+          cosa cambia rispetto a ChatGPT, come gestire la prova gratuita, i piani,
+          la fatturazione e il supporto.
+        </p>
+
+        <!-- CTA DIRETTA AI PIANI -->
+        <div class="faq-cta-row">
+          <a href="checkout.html" class="btn primary">Attiva ora la prova gratuita di 3 giorni</a>
+          <a href="index.html#demo" class="btn ghost">Prova una domanda demo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOCCO FAQ INTERATTIVE -->
+    <section class="section">
+      <div class="section-inner narrow">
+        <div class="section-header">
+          <p class="section-eyebrow">Risposte chiare</p>
+          <h2>Tutto quello che devi sapere prima di abbonarti.</h2>
+          <p class="section-subtitle">
+            Abbiamo raccolto le domande che ci fanno più spesso saloni, titolari e responsabili tecnici.
+            Se ti resta ancora qualche dubbio puoi sempre scriverci direttamente.
+          </p>
+        </div>
+
+        <div class="faq-grid">
+          <!-- FAQ 1 -->
+          <article class="faq-item">
+            <button class="faq-question">
+              <span>Che cos’è esattamente HORO AI?</span>
+              <span class="faq-toggle">⌄</span>
+            </button>
+            <div class="faq-answer">
+              HORO AI è un assistente digitale pensato solo per parrucchieri e saloni.  
+              Non è una chat generica: è progettata per aiutarti su tre aree chiave:
+              <br><br>
+              • <strong>Tecnica colore</strong>: formule in grammi, correzioni, viraggi, gestione danni.<br>
+              • <strong>Marketing</strong>: idee promo, comunicazioni ai clienti, strategie per riempire i buchi in agenda.<br>
+              • <strong>Gestione salone</strong>: listini, pacchetti, abbonamenti, organizzazione e team.
+            </div>
+          </article>
+
+          <!-- FAQ 2 – DIFFERENZA CHATGPT -->
+          <article class="faq-item">
+            <button class="faq-question">
+              <span>Qual è la differenza tra ChatGPT e HORO AI?</span>
+              <span class="faq-toggle">⌄</span>
+            </button>
+            <div class="faq-answer">
+              ChatGPT è un’AI generale che può parlare di tutto, ma non è pensata nello specifico per il lavoro in salone.
+              <br><br>
+              HORO AI invece è costruita attorno al mondo <strong>hair & beauty</strong> e alla realtà dei parrucchieri:
+              <br><br>
+              • Linguaggio, esempi e casi sono quelli di un salone vero.<br>
+              • Le risposte sono orientate a <strong>servizi, tempi, prezzi e risultati</strong> per le tue clienti.<br>
+              • L’obiettivo non è fare “chiacchiere”, ma aiutarti a decidere con sicurezza su formule, promo e gestione.
+              <br><br>
+              In sintesi: ChatGPT è universale, HORO AI è il “cervello digitale” specifico per il tuo salone.
+            </div>
+          </article>
+
+          <!-- FAQ 3 – PROVA GRATUITA -->
+          <article class="faq-item">
+            <button class="faq-question">
+              <span>Come funziona la prova gratuita di 3 giorni?</span>
+              <span class="faq-toggle">⌄</span>
+            </button>
+            <div class="faq-answer">
+              Quando attivi HORO AI scegli subito un piano (Mensile, Trimestrale o Annuale),
+              ma i <strong>primi 3 giorni sono completamente gratuiti</strong>.
+              <br><br>
+              • Puoi usare HORO AI senza limiti su casi reali di salone.<br>
+              • Hai accesso alle stesse funzioni del piano che hai scelto.<br>
+              • Prima della fine della prova puoi decidere se continuare o disdire.
+            </div>
+          </article>
+
+          <!-- FAQ 4 – DISDETTA -->
+          <article class="faq-item">
+            <button class="faq-question">
+              <span>Posso disdire il piano quando voglio?</span>
+              <span class="faq-toggle">⌄</span>
+            </button>
+            <div class="faq-answer">
+              Sì. Puoi <strong>disdire in qualsiasi momento</strong>, sia durante il periodo di prova gratuita,
+              sia durante l’abbonamento attivo.
+              <br><br>
+              • Se disdici <strong>entro i 3 giorni di prova</strong>, non ti verrà addebitato nulla.<br>
+              • Se disdici dopo l’addebito, il piano resta attivo fino alla sua naturale scadenza
+                (fine mese, fine trimestre o fine anno) e poi non si rinnoverà più in automatico.
+            </div>
+          </article>
+
+          <!-- FAQ 5 – ACCESSO E OTP -->
+          <article class="faq-item">
+            <button class="faq-question">
+              <span>Come accedo all’app e a cosa serve l’OTP via SMS?</span>
+              <span class="faq-toggle">⌄</span>
+            </button>
+            <div class="faq-answer">
+              Durante l’acquisto inserisci il <strong>numero di telefono</strong> e imposti una <strong>password</strong>.
+              <br><br>
+              Quando scarichi l’app HORO AI o apri la Web App:
+              <br><br>
+              • Inserisci il numero di telefono e la password usati in fase di attivazione.<br>
+              • Ricevi un <strong>codice OTP via SMS</strong> per verificare che quel numero sia reale e collegato al tuo account.<br>
+              • Una volta verificato, puoi usare HORO AI in modo sicuro da smartphone, tablet o computer.
+            </div>
+          </article>
+
+          <!-- FAQ 6 – DISPOSITIVI -->
+          <article class="faq-item">
+            <button class="faq-question">
+              <span>Posso usare HORO AI da più dispositivi (salone, casa, smartphone)?</span>
+              <span class="faq-toggle">⌄</span>
+            </button>
+            <div class="faq-answer">
+              Sì. Puoi accedere a HORO AI da più dispositivi usando sempre lo stesso
+              <strong>numero di telefono</strong> e la stessa <strong>password</strong>.
+              <br><br>
+              Ogni volta che accedi da un nuovo dispositivo ti verrà richiesto un <strong>OTP via SMS</strong> per sicurezza.
+            </div>
+          </article>
+
+          <!-- FAQ 7 – PIANI E PREZZI -->
+          <article class="faq-item">
+            <button class="faq-question">
+              <span>Qual è la differenza tra piano Mensile, Trimestrale e Annuale?</span>
+              <span class="faq-toggle">⌄</span>
+            </button>
+            <div class="faq-answer">
+              Le funzioni dell’app sono le stesse, cambia il modo in cui pianifichi l’investimento:
+              <br><br>
+              • <strong>Mensile – € 30/mese</strong>: massimo controllo, rinnovo mese per mese.<br>
+              • <strong>Trimestrale – € 75 / 3 mesi</strong>: la formula più scelta, ti permette di vedere l’impatto
+                su un periodo serio di lavoro.<br>
+              • <strong>Annuale – € 299/anno</strong>: è la scelta per chi vuole HORO AI come riferimento fisso
+                per tutto l’anno, al prezzo più conveniente.
+            </div>
+          </article>
+
+          <!-- FAQ 8 – FATTURAZIONE -->
+          <article class="faq-item">
+            <button class="faq-question">
+              <span>Ricevo fattura per il mio abbonamento HORO AI?</span>
+              <span class="faq-toggle">⌄</span>
+            </button>
+            <div class="faq-answer">
+              Certamente. Durante il checkout inserisci i <strong>dati di fatturazione</strong> del tuo salone o della tua azienda.
+              <br><br>
+              Per ogni pagamento generiamo una fattura elettronica secondo la normativa italiana
+              e ti inviamo una copia via email all’indirizzo indicato.
+            </div>
+          </article>
+
+          <!-- FAQ 9 – SICUREZZA DATI -->
+          <article class="faq-item">
+            <button class="faq-question">
+              <span>I dati delle mie clienti e del mio salone sono al sicuro?</span>
+              <span class="faq-toggle">⌄</span>
+            </button>
+            <div class="faq-answer">
+              Sì. Lavoriamo con provider di pagamento esterni certificati:  
+              <strong>i dati della tua carta non vengono mai salvati nei sistemi HORO</strong>.
+              <br><br>
+              Le conversazioni con HORO AI vengono utilizzate per migliorare la qualità del servizio,
+              ma non vengono condivise con terze parti per fini pubblicitari.
+            </div>
+          </article>
+
+          <!-- FAQ 10 – SUPPORTO -->
+          <article class="faq-item">
+            <button class="faq-question">
+              <span>Cosa devo fare se ho problemi con accesso, pagamento o domande sul servizio?</span>
+              <span class="faq-toggle">⌄</span>
+            </button>
+            <div class="faq-answer">
+              Puoi contattare il nostro supporto in qualsiasi momento:
+              <br><br>
+              • Email: <a href="mailto:support@horoaipro.com">support@horoaipro.com</a><br>
+              • Telefono / WhatsApp: <a href="tel:+393319666833">331 966 6833</a>
+              <br><br>
+              Ti consigliamo di indicare sempre <strong>nome del salone</strong> e
+              <strong>numero di telefono</strong> associato all’account HORO AI, così possiamo aiutarti più velocemente.
+            </div>
+          </article>
+        </div>
+
+        <p class="faq-note">
+          Non hai trovato la risposta che cercavi?  
+          Scrivici direttamente o prova HORO AI per 3 giorni sul tuo salone:
+          spesso la miglior risposta arriva quando inizi a usarla sulle tue clienti reali.
+        </p>
+
+        <div class="faq-cta-row">
+          <a href="checkout.html" class="btn primary">Attiva subito la prova gratuita</a>
+          <a href="contattaci.html" class="btn ghost">Contatta il team HORO AI</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="mega-footer">
+    <div class="mega-footer-inner">
+      <!-- MENU A COLONNE -->
+      <div class="mega-footer-grid">
+        <!-- COLONNA 1 – CHI SIAMO -->
+        <div class="footer-column">
+          <h3 class="footer-heading">Chi siamo</h3>
+          <ul class="footer-menu">
+            <li><a href="missione.html">Missione</a></li>
+            <li><a href="manuale.html">Manuale aziendale</a></li>
+            <li><a href="lavora.html">Lavora con noi</a></li>
+            <li><a href="investitori.html">Investitori</a></li>
+            <li><a href="contattaci.html">Contattaci</a></li>
+          </ul>
+        </div>
+
+        <!-- COLONNA 2 – APP -->
+        <div class="footer-column">
+          <h3 class="footer-heading">App</h3>
+          <ul class="footer-menu">
+            <li><a href="#">HoroAI per Android</a></li>
+            <li><a href="#">HoroAI per iOS</a></li>
+            <li><a href="#">Horo AI Web</a></li>
+          </ul>
+        </div>
+
+        <!-- COLONNA 3 – AIUTO E SUPPORTO -->
+        <div class="footer-column">
+          <h3 class="footer-heading">Aiuto e supporto</h3>
+          <ul class="footer-menu">
+           <li><a href="faq.html">FAQ HoroAI</a></li>
+    <li><a href="supporto.html">Supporto</a></li>
+          </ul>
+        </div>
+
+        <!-- COLONNA 4 – PRIVACY E TERMINI -->
+        <div class="footer-column">
+          <h3 class="footer-heading">Privacy e termini</h3>
+          <ul class="footer-menu">
+            <li><a href="#">Linee guida della community</a></li>
+            <li><a href="#">Termini</a></li>
+            <li><a href="#">Privacy</a></li>
+          </ul>
+        </div>
+
+        <!-- COLONNA 5 – SOCIAL -->
+        <div class="footer-column">
+          <h3 class="footer-heading">Social</h3>
+          <ul class="footer-menu">
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">YouTube</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- RIGA FINALE -->
+      <div class="mega-footer-bottom">
+        <div>
+          <span class="mega-footer-brand">© 2025 HORO AI – HORO Cosmetics.</span><br />
+          <span class="mega-footer-note">Il cervello digitale del tuo salone.</span>
+        </div>
+
+        <div class="footer-store-logos">
+          <a href="#"><img src="assets/img/appstore.png" alt="App Store" /></a>
+          <a href="#"><img src="assets/img/googleplay.png" alt="Google Play" /></a>
+          <a href="#"><img src="assets/img/webapp.png" alt="Web App" /></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script navbar + FAQ -->
+  <script src="assets/js/main.js"></script>
+  <script>
+    // Accordion FAQ
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        const isOpen = item.classList.contains('open');
+        // Chiudi tutte
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+        // Se quella cliccata non era aperta, aprila
+        if (!isOpen) item.classList.add('open');
+      });
+    });
+  </script>
+</body>
+</html>

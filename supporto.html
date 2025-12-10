@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <title>HORO AI – Supporto</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Supporto HORO AI: assistenza per accesso, pagamenti, fatture, problemi tecnici e utilizzo dell’app per parrucchieri."
+  />
+
+  <!-- Font Inter -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stili globali -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- Stili specifici supporto -->
+  <style>
+    .support-hero {
+      padding-top: 90px;
+      padding-bottom: 40px;
+    }
+
+    .support-grid {
+      margin-top: 26px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .support-card {
+      border-radius: 20px;
+      background: radial-gradient(circle at top left, rgba(163,125,81,0.22), rgba(0,0,0,0.9));
+      border: 1px solid rgba(255,255,255,0.14);
+      padding: 18px 16px 16px;
+      font-size: 0.9rem;
+      color: var(--grigio-medio);
+      line-height: 1.7;
+    }
+
+    .support-card h3 {
+      font-size: 0.98rem;
+      margin-bottom: 8px;
+      color: #ffffff;
+    }
+
+    .support-highlight {
+      margin-top: 28px;
+      border-radius: 20px;
+      background: rgba(0,0,0,0.65);
+      border: 1px solid rgba(255,255,255,0.16);
+      padding: 18px 18px 16px;
+      font-size: 0.9rem;
+      color: var(--grigio-medio);
+      line-height: 1.8;
+    }
+
+    .support-highlight strong {
+      color: #ffffff;
+    }
+
+    .support-cta-row {
+      margin-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .support-contact-block {
+      margin-top: 30px;
+      border-radius: 18px;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.12);
+      padding: 16px 16px 14px;
+      font-size: 0.9rem;
+      color: var(--grigio-medio);
+      line-height: 1.8;
+    }
+
+    .support-contact-block a {
+      color: var(--oro-soft);
+      text-decoration: none;
+    }
+
+    .support-contact-block a:hover {
+      text-decoration: underline;
+    }
+
+    .support-list {
+      margin-top: 8px;
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .support-list li {
+      position: relative;
+      padding-left: 14px;
+      margin-bottom: 4px;
+    }
+
+    .support-list li::before {
+      content: "•";
+      position: absolute;
+      left: 2px;
+      top: 0;
+      color: var(--oro-soft);
+    }
+
+    @media (max-width: 960px) {
+      .support-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .support-hero {
+        padding-top: 70px;
+      }
+      .support-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .support-cta-row {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+
+  <main>
+    <!-- HERO SUPPORTO -->
+    <section class="section support-hero">
+      <div class="section-inner narrow">
+        <p class="hero-eyebrow">Supporto HORO AI</p>
+        <h1>Hai bisogno di aiuto con HORO AI?</h1>
+        <p class="section-subtitle">
+          Siamo qui per aiutarti su accesso, OTP, pagamenti, fatturazione, utilizzo dell’app e qualsiasi dubbio
+          legato all’uso di HORO AI nel tuo salone.  
+          Scegli il canale più comodo per te e segui le indicazioni qui sotto.
+        </p>
+
+        <div class="support-cta-row">
+          <a href="faq.html" class="btn ghost">Consulta le FAQ HoroAI</a>
+          <a href="mailto:support@horoaipro.com" class="btn primary">Scrivi al supporto via email</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOCCHI SUPPORTO -->
+    <section class="section">
+      <div class="section-inner">
+        <div class="section-header">
+          <p class="section-eyebrow">Tipi di richiesta</p>
+          <h2>Ti aiutiamo in modo rapido se ci dai le informazioni giuste.</h2>
+          <p class="section-subtitle">
+            Prima di scriverci, individua il tipo di problema che stai vivendo:
+            in questo modo possiamo risponderti in modo preciso e molto più veloce.
+          </p>
+        </div>
+
+        <div class="support-grid">
+          <!-- CARD 1 -->
+          <article class="support-card">
+            <h3>Problemi di accesso / OTP</h3>
+            <p>
+              Non riesci ad entrare in HORO AI? Non ricevi il codice OTP via SMS?
+            </p>
+            <p>
+              Verifica che il <strong>numero di telefono</strong> inserito in app sia lo stesso usato in fase di acquisto
+              e che il telefono abbia copertura rete.
+            </p>
+            <p>
+              Se ancora non funziona, scrivici indicando:
+            </p>
+            <ul class="support-list">
+              <li>Nome del salone</li>
+              <li>Numero di telefono usato per l’account</li>
+              <li>Marca e modello del dispositivo (es. iPhone 14, Samsung S23)</li>
+            </ul>
+          </article>
+
+          <!-- CARD 2 -->
+          <article class="support-card">
+            <h3>Pagamenti e fatture</h3>
+            <p>
+              Hai dubbi su addebiti, scadenze o fatture dell’abbonamento HORO AI?
+            </p>
+            <p>
+              Nella mail di conferma trovi sempre il riepilogo del piano attivo e
+              i dati di fatturazione usati. Se serve assistenza, scrivici indicando:
+            </p>
+            <ul class="support-list">
+              <li>Ragione sociale o intestazione fattura</li>
+              <li>Partita IVA / Codice fiscale</li>
+              <li>Indirizzo email usato in fase di checkout</li>
+            </ul>
+          </article>
+
+          <!-- CARD 3 -->
+          <article class="support-card">
+            <h3>Bug, errori o comportamenti strani</h3>
+            <p>
+              L’app si blocca? Vedi errori a schermo? La risposta di HORO AI sembra non arrivare?
+            </p>
+            <p>
+              Fai uno screenshot se puoi, e scrivici includendo:
+            </p>
+            <ul class="support-list">
+              <li>Descrizione breve del problema</li>
+              <li>Passaggi che hai fatto prima che succedesse</li>
+              <li>Screenshot o video (se possibile)</li>
+            </ul>
+          </article>
+
+          <!-- CARD 4 -->
+          <article class="support-card">
+            <h3>Consigli su utilizzo e casi reali</h3>
+            <p>
+              Vuoi capire come sfruttare meglio HORO AI su colore, marketing o gestione del team?
+            </p>
+            <p>
+              Puoi:
+            </p>
+            <ul class="support-list">
+              <li>Partire dalla demo sul sito per fare test rapidi</li>
+              <li>Usare la prova gratuita di 3 giorni su casi reali</li>
+              <li>Scriverci raccontando il tuo tipo di salone e obiettivi</li>
+            </ul>
+          </article>
+
+          <!-- CARD 5 -->
+          <article class="support-card">
+            <h3>Cambio piano o disdetta</h3>
+            <p>
+              Vuoi passare da Mensile a Trimestrale o Annuale?  
+              Vuoi disdire il rinnovo automatico?
+            </p>
+            <p>
+              Scrivici indicando:
+            </p>
+            <ul class="support-list">
+              <li>Piano attuale (Mensile / Trimestrale / Annuale)</li>
+              <li>Piano che vorresti attivare oppure “Disdetta”</li>
+              <li>Numero di telefono associato all’account</li>
+            </ul>
+            <p>
+              Ti confermeremo via mail la modifica o la disattivazione del rinnovo.
+            </p>
+          </article>
+
+          <!-- CARD 6 -->
+          <article class="support-card">
+            <h3>Proposte, partnership, Academy</h3>
+            <p>
+              Sei un’azienda del settore, un’accademia o un gruppo di saloni e vuoi parlare di progetti dedicati?
+            </p>
+            <p>
+              Usa il canale <strong>Investitori</strong> o <strong>Contattaci</strong> dal menu,
+              oppure scrivici direttamente indicando:
+            </p>
+            <ul class="support-list">
+              <li>Nome azienda o brand</li>
+              <li>Numero di saloni/giorni formativi</li>
+              <li>Tipo di proposta o collaborazione</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- BLOCCO EVIDENZA -->
+        <div class="support-highlight">
+          <strong>Più informazioni ci dai, più veloci siamo.</strong><br><br>
+          Ogni volta che ci contatti, cerca di includere sempre almeno:
+          <ul class="support-list">
+            <li>Nome del salone</li>
+            <li>Numero di telefono usato per HORO AI</li>
+            <li>Email usata in fase di acquisto</li>
+          </ul>
+          In questo modo possiamo trovare subito il tuo profilo e rispondere in modo concreto,
+          senza giri di mail inutili.
+        </div>
+
+        <!-- CONTATTI DIRETTI -->
+        <div class="support-contact-block">
+          <p><strong>Contatti diretti del supporto HORO AI</strong></p>
+          <p>
+            📧 Email: <a href="mailto:support@horoaipro.com">support@horoaipro.com</a><br />
+            📞 Telefono: <a href="tel:+393319666833">331 966 6833</a><br />
+            💬 WhatsApp: <a href="https://wa.me/393319666833" target="_blank" rel="noopener">331 966 6833</a>
+          </p>
+          <p>
+            Ti rispondiamo il prima possibile negli orari lavorativi.  
+            Per urgenze legate a blocchi in salone ti consigliamo di scrivere direttamente su WhatsApp
+            specificando <strong>“URGENZA SALONE”</strong> all’inizio del messaggio.
+          </p>
+          <div class="support-cta-row">
+            <a href="faq.html" class="btn ghost">Vai alle FAQ HoroAI</a>
+            <a href="contattaci.html" class="btn primary">Vai alla pagina Contattaci</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="mega-footer">
+    <div class="mega-footer-inner">
+      <!-- MENU A COLONNE -->
+      <div class="mega-footer-grid">
+        <!-- COLONNA 1 – CHI SIAMO -->
+        <div class="footer-column">
+          <h3 class="footer-heading">Chi siamo</h3>
+          <ul class="footer-menu">
+            <li><a href="missione.html">Missione</a></li>
+            <li><a href="manuale.html">Manuale aziendale</a></li>
+            <li><a href="lavora.html">Lavora con noi</a></li>
+            <li><a href="investitori.html">Investitori</a></li>
+            <li><a href="contattaci.html">Contattaci</a></li>
+          </ul>
+        </div>
+
+        <!-- COLONNA 2 – APP -->
+        <div class="footer-column">
+          <h3 class="footer-heading">App</h3>
+          <ul class="footer-menu">
+            <li><a href="#">HoroAI per Android</a></li>
+            <li><a href="#">HoroAI per iOS</a></li>
+            <li><a href="#">Horo AI Web</a></li>
+          </ul>
+        </div>
+
+        <!-- COLONNA 3 – AIUTO E SUPPORTO -->
+        <div class="footer-column">
+          <h3 class="footer-heading">Aiuto e supporto</h3>
+          <ul class="footer-menu">
+            <li><a href="faq.html">FAQ HoroAI</a></li>
+            <li><a href="supporto.html">Supporto</a></li>
+          </ul>
+        </div>
+
+        <!-- COLONNA 4 – PRIVACY E TERMINI -->
+        <div class="footer-column">
+          <h3 class="footer-heading">Privacy e termini</h3>
+          <ul class="footer-menu">
+            <li><a href="#">Linee guida della community</a></li>
+            <li><a href="#">Termini</a></li>
+            <li><a href="#">Privacy</a></li>
+          </ul>
+        </div>
+
+        <!-- COLONNA 5 – SOCIAL -->
+        <div class="footer-column">
+          <h3 class="footer-heading">Social</h3>
+          <ul class="footer-menu">
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">YouTube</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- RIGA FINALE -->
+      <div class="mega-footer-bottom">
+        <div>
+          <span class="mega-footer-brand">© 2025 HORO AI – HORO Cosmetics.</span><br />
+          <span class="mega-footer-note">Il cervello digitale del tuo salone.</span>
+        </div>
+
+        <div class="footer-store-logos">
+          <a href="#"><img src="assets/img/appstore.png" alt="App Store" /></a>
+          <a href="#"><img src="assets/img/googleplay.png" alt="Google Play" /></a>
+          <a href="#"><img src="assets/img/webapp.png" alt="Web App" /></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script navbar -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

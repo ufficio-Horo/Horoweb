@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <title>HORO AI – Attiva il tuo abbonamento</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Attiva HORO AI compilando i dati personali, del salone e di fatturazione. Il tuo numero di telefono diventa la chiave di accesso all’app con OTP via SMS."
+  />
+
+  <!-- Font Inter -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stili -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- NAVBAR (stessa struttura delle altre pagine) -->
+  <header class="navbar">
+    <!-- Qui resta esattamente il tuo contenuto di navbar,
+         non lo tocco perché è già perfetto negli altri file -->
+  </header>
+
+  <main>
+    <!-- HERO CHECKOUT -->
+    <section class="section checkout-hero">
+      <div class="section-inner narrow">
+        <p class="hero-eyebrow">Attivazione HORO AI</p>
+        <h1>Compila i tuoi dati e collega il numero con cui accederai all’app.</h1>
+        <p class="section-subtitle">
+          Questo modulo serve per creare il tuo profilo, i dati di fatturazione e collegare
+          il <strong>numero di telefono</strong> che userai per accedere ad HORO AI.
+          L’OTP via SMS ti verrà richiesto <strong>solo al primo accesso dall’app</strong>,
+          dopo aver inserito numero e password.
+        </p>
+      </div>
+    </section>
+
+    <!-- CARD CHECKOUT COMPLETA -->
+    <section class="section checkout-body">
+      <div class="section-inner">
+        <div class="checkout-shell">
+          <!-- COLONNA SINISTRA: FORM -->
+          <div class="checkout-form-col">
+            <form id="checkoutForm" class="checkout-form" action="#" method="post">
+              <!-- BLOCCO 1: PIANO -->
+              <div class="checkout-block">
+                <div class="checkout-block-header">
+                  <span class="block-step">1</span>
+                  <div>
+                    <h2>Seleziona il piano</h2>
+                    <p>Scegli la formula di abbonamento con cui vuoi attivare HORO AI.</p>
+                  </div>
+                </div>
+
+                <div class="plan-row">
+                  <label class="plan-pill">
+                    <input type="radio" name="plan" value="monthly" checked />
+                    <span class="pill-main">
+                      <span class="pill-title">Mensile</span>
+                      <span class="pill-price">€ 30 / mese</span>
+                    </span>
+                    <span class="pill-note">Ingresso flessibile</span>
+                  </label>
+
+                  <label class="plan-pill">
+                    <input type="radio" name="plan" value="quarterly" />
+                    <span class="pill-main">
+                      <span class="pill-title">Trimestrale</span>
+                      <span class="pill-price">€ 75 / 3 mesi</span>
+                    </span>
+                    <span class="pill-note">Più scelto</span>
+                  </label>
+
+                  <label class="plan-pill">
+                    <input type="radio" name="plan" value="yearly" />
+                    <span class="pill-main">
+                      <span class="pill-title">Annuale</span>
+                      <span class="pill-price">€ 299 / anno</span>
+                    </span>
+                    <span class="pill-note">Massimo risparmio</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- BLOCCO 2: DATI PERSONALI -->
+              <div class="checkout-block">
+                <div class="checkout-block-header">
+                  <span class="block-step">2</span>
+                  <div>
+                    <h2>Dati personali</h2>
+                    <p>Chi sarà il referente principale per HORO AI.</p>
+                  </div>
+                </div>
+
+                <div class="field-grid">
+                  <div class="field">
+                    <label for="firstName">Nome</label>
+                    <input
+                      type="text"
+                      id="firstName"
+                      name="first_name"
+                      placeholder="Es. Mario"
+                      required
+                    />
+                  </div>
+                  <div class="field">
+                    <label for="lastName">Cognome</label>
+                    <input
+                      type="text"
+                      id="lastName"
+                      name="last_name"
+                      placeholder="Es. Rossi"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="field-grid">
+                  <div class="field">
+                    <label for="email">Email</label>
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      placeholder="Es. info@tuosalone.it"
+                      required
+                    />
+                  </div>
+                  <div class="field">
+                    <label for="phone">Numero di telefono (accesso all’app)</label>
+                    <div class="field-inline">
+                      <span class="phone-prefix">+39</span>
+                      <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="Es. 333 123 4567"
+                        required
+                      />
+                    </div>
+                    <p class="field-help">
+                      Con questo numero riceverai il <strong>codice OTP via SMS</strong>
+                      per entrare in HORO AI.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- BLOCCO 3: DATI DEL SALONE -->
+              <div class="checkout-block">
+                <div class="checkout-block-header">
+                  <span class="block-step">3</span>
+                  <div>
+                    <h2>Dati del salone</h2>
+                    <p>Dati utili per personalizzare il tuo profilo e la consulenza.</p>
+                  </div>
+                </div>
+
+                <div class="field-grid">
+                  <div class="field">
+                    <label for="salonName">Nome del salone</label>
+                    <input
+                      type="text"
+                      id="salonName"
+                      name="salon_name"
+                      placeholder="Es. HORO Beauty Salon"
+                      required
+                    />
+                  </div>
+                  <div class="field">
+                    <label for="salonCity">Città</label>
+                    <input
+                      type="text"
+                      id="salonCity"
+                      name="salon_city"
+                      placeholder="Es. Milano"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="field-grid">
+                  <div class="field">
+                    <label for="salonAddress">Indirizzo</label>
+                    <input
+                      type="text"
+                      id="salonAddress"
+                      name="salon_address"
+                      placeholder="Via / Piazza e numero civico"
+                      required
+                    />
+                  </div>
+                  <div class="field">
+                    <label for="salonZip">CAP</label>
+                    <input
+                      type="text"
+                      id="salonZip"
+                      name="salon_zip"
+                      placeholder="Es. 20100"
+                      required
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <!-- BLOCCO 4: DATI DI FATTURAZIONE -->
+              <div class="checkout-block">
+                <div class="checkout-block-header">
+                  <span class="block-step">4</span>
+                  <div>
+                    <h2>Dati per la fattura</h2>
+                    <p>Servono per emettere regolarmente le fatture del tuo abbonamento.</p>
+                  </div>
+                </div>
+
+                <div class="field field-checkbox-inline">
+                  <label>
+                    <input type="checkbox" id="sameBilling" checked />
+                    Dati di fatturazione uguali ai dati del salone
+                  </label>
+                </div>
+
+                <div class="billing-fields billing-disabled">
+                  <div class="field-grid">
+                    <div class="field">
+                      <label for="billingName">Intestazione fattura / Ragione sociale</label>
+                      <input
+                        type="text"
+                        id="billingName"
+                        name="billing_name"
+                        placeholder="Es. HORO Beauty S.R.L."
+                        required
+                      />
+                    </div>
+                    <div class="field">
+                      <label for="vatNumber">Partita IVA / Codice fiscale</label>
+                      <input
+                        type="text"
+                        id="vatNumber"
+                        name="vat_number"
+                        placeholder="Es. 12345678901"
+                        required
+                      />
+                    </div>
+                  </div>
+
+                  <div class="field-grid">
+                    <div class="field">
+                      <label for="billingAddress">Indirizzo di fatturazione</label>
+                      <input
+                        type="text"
+                        id="billingAddress"
+                        name="billing_address"
+                        placeholder="Via / Piazza e numero civico"
+                        required
+                      />
+                    </div>
+                    <div class="field">
+                      <label for="billingCity">Città</label>
+                      <input
+                        type="text"
+                        id="billingCity"
+                        name="billing_city"
+                        placeholder="Es. Milano"
+                        required
+                      />
+                    </div>
+                  </div>
+
+                  <div class="field-grid">
+                    <div class="field">
+                      <label for="billingZip">CAP</label>
+                      <input
+                        type="text"
+                        id="billingZip"
+                        name="billing_zip"
+                        placeholder="Es. 20100"
+                        required
+                      />
+                    </div>
+                    <div class="field">
+                      <label for="billingCountry">Paese</label>
+                      <input
+                        type="text"
+                        id="billingCountry"
+                        name="billing_country"
+                        placeholder="Es. Italia"
+                        required
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- BLOCCO FINALE: PRIVACY + CTA -->
+              <div class="checkout-block checkout-block-last">
+                <div class="field field-checkbox-inline">
+                  <label>
+                    <input type="checkbox" name="privacy" required />
+                    Dichiaro di aver letto e accettato
+                    <a href="#" target="_blank">Privacy Policy</a> e
+                    <a href="#" target="_blank">Termini di servizio</a>.
+                  </label>
+                </div>
+
+                <button type="submit" class="btn primary full">
+                  Procedi al pagamento sicuro
+                </button>
+
+                <p class="checkout-small-note">
+                  Dopo il pagamento verrai reindirizzato a una pagina di conferma
+                  e riceverai una <strong>mail con i tuoi dati di accesso</strong> e i link
+                  per scaricare l’app. L’OTP via SMS ti verrà chiesto direttamente in app
+                  al primo login.
+                </p>
+              </div>
+            </form>
+          </div>
+
+          <!-- COLONNA DESTRA: RIEPILOGO & TRUST -->
+          <aside class="checkout-summary-col">
+            <div class="summary-card">
+              <h3>Riepilogo abbonamento</h3>
+              <div class="summary-row">
+                <span>Piano selezionato</span>
+                <span id="summaryPlan">Mensile – € 30 / mese</span>
+              </div>
+              <div class="summary-row">
+                <span>Prova gratuita</span>
+                <span>3 giorni inclusi</span>
+              </div>
+              <div class="summary-row">
+                <span>Primo addebito</span>
+                <span id="summaryAmount">€ 30 dopo la prova</span>
+              </div>
+              <p class="summary-note">
+                I dettagli esatti di rinnovo e importo saranno confermati nella pagina di pagamento sicuro
+                (es. Stripe, PayPal o altro provider).
+              </p>
+            </div>
+
+            <div class="summary-card secondary">
+              <h3>Come userai HORO AI</h3>
+              <ul class="summary-list">
+                <li>Accedi con il <strong>numero di telefono</strong> che hai inserito qui.</li>
+                <li>Ricevi un <strong>codice OTP via SMS</strong> per ogni nuovo dispositivo.</li>
+                <li>Usi HORO AI da <strong>iOS, Android e Web App</strong> con lo stesso account.</li>
+              </ul>
+            </div>
+
+            <div class="summary-card tertiary">
+              <h3>Pagamento sicuro</h3>
+              <p class="summary-note">
+                I pagamenti sono gestiti da un provider esterno certificato.  
+                I dati della tua carta non saranno mai salvati nei sistemi HORO.
+              </p>
+              <div class="pay-logos">
+                <span>Visa</span>
+                <span>Mastercard</span>
+                <span>Apple Pay</span>
+                <span>Google Pay</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="mega-footer">
+    <div class="mega-footer-inner">
+      <!-- MENU A COLONNE -->
+      <div class="mega-footer-grid">
+        <!-- COLONNA 1 – CHI SIAMO -->
+        <div class="footer-column">
+          <h3 class="footer-heading">Chi siamo</h3>
+          <ul class="footer-menu">
+            <li><a href="missione.html">Missione</a></li>
+            <li><a href="manuale.html">Manuale aziendale</a></li>
+            <li><a href="lavora.html">Lavora con noi</a></li>
+            <li><a href="investitori.html">Investitori</a></li>
+            <li><a href="contattaci.html">Contattaci</a></li>
+          </ul>
+        </div>
+
+        <!-- COLONNA 2 – APP -->
+        <div class="footer-column">
+          <h3 class="footer-heading">App</h3>
+          <ul class="footer-menu">
+            <li><a href="#">HoroAI per Android</a></li>
+            <li><a href="#">HoroAI per iOS</a></li>
+            <li><a href="#">Horo AI Web</a></li>
+          </ul>
+        </div>
+
+        <!-- COLONNA 3 – AIUTO E SUPPORTO -->
+        <div class="footer-column">
+          <h3 class="footer-heading">Aiuto e supporto</h3>
+          <ul class="footer-menu">
+            <li><a href="faq.html">FAQ HoroAI</a></li>
+            <li><a href="supporto.html">Supporto</a></li>
+          </ul>
+        </div>
+
+        <!-- COLONNA 4 – PRIVACY E TERMINI -->
+        <div class="footer-column">
+          <h3 class="footer-heading">Privacy e termini</h3>
+          <ul class="footer-menu">
+            <li><a href="#">Linee guida della community</a></li>
+            <li><a href="#">Termini</a></li>
+            <li><a href="#">Privacy</a></li>
+          </ul>
+        </div>
+
+        <!-- COLONNA 5 – SOCIAL -->
+        <div class="footer-column">
+          <h3 class="footer-heading">Social</h3>
+          <ul class="footer-menu">
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">YouTube</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- RIGA FINALE: COPYRIGHT + LOGHI STORE -->
+      <div class="mega-footer-bottom">
+        <div>
+          <span class="mega-footer-brand">© 2025 HORO AI – HORO Cosmetics.</span><br />
+          <span class="mega-footer-note">Il cervello digitale del tuo salone.</span>
+        </div>
+
+        <div class="footer-store-logos">
+          <a href="#"><img src="assets/img/appstore.png" alt="Scarica su App Store" /></a>
+          <a href="#"><img src="assets/img/googleplay.png" alt="Disponibile su Google Play" /></a>
+          <a href="#"><img src="assets/img/webapp.png" alt="Apri la Web App" /></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="assets/js/main.js"></script>
+
+  <!-- Script semplice per aggiornare il riepilogo piano -->
+  <script>
+    const planInputs = document.querySelectorAll('input[name="plan"]');
+    const summaryPlan = document.getElementById('summaryPlan');
+    const summaryAmount = document.getElementById('summaryAmount');
+
+    const planMap = {
+      monthly: {
+        label: 'Mensile – € 30 / mese',
+        amount: '€ 30 dopo la prova'
+      },
+      quarterly: {
+        label: 'Trimestrale – € 75 / 3 mesi',
+        amount: '€ 75 dopo la prova'
+      },
+      yearly: {
+        label: 'Annuale – € 299 / anno',
+        amount: '€ 299 dopo la prova'
+      }
+    };
+
+    planInputs.forEach((input) => {
+      input.addEventListener('change', () => {
+        const value = input.value;
+        summaryPlan.textContent = planMap[value].label;
+        summaryAmount.textContent = planMap[value].amount;
+      });
+    });
+
+    // Opzione "uguale al salone" (solo effetto visivo per ora)
+    const sameBilling = document.getElementById('sameBilling');
+    const billingFields = document.querySelector('.billing-fields');
+
+    sameBilling.addEventListener('change', () => {
+      if (sameBilling.checked) {
+        billingFields.classList.add('billing-disabled');
+      } else {
+        billingFields.classList.remove('billing-disabled');
+      }
+    });
+  </script>
+</body>
+</html>

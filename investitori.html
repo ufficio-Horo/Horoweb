@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <title>HORO AI – Investitori</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Scopri HORO AI dal punto di vista degli investitori: visione, modello di business SaaS, opportunità di mercato nel settore hair & beauty e roadmap di crescita."
+  />
+
+  <!-- Font Inter -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stili globali -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- Stili specifici pagina investitori -->
+  <style>
+    .invest-hero {
+      padding: 90px 20px 60px;
+      background: radial-gradient(circle at top, #261714 0%, #050406 52%, #000000 100%);
+    }
+
+    .invest-hero-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: 36px;
+      align-items: center;
+    }
+
+    .invest-hero-tag {
+      font-size: 0.85rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--oro-soft);
+      margin-bottom: 10px;
+    }
+
+    .invest-hero h1 {
+      font-size: clamp(2.3rem, 3.3vw, 3rem);
+      line-height: 1.05;
+      margin-bottom: 16px;
+    }
+
+    .invest-hero-subtitle {
+      color: var(--grigio-medio);
+      font-size: 0.98rem;
+      line-height: 1.7;
+      margin-bottom: 22px;
+    }
+
+    .invest-hero-points {
+      list-style: none;
+      margin-bottom: 24px;
+      color: var(--grigio-chiaro);
+      font-size: 0.9rem;
+    }
+
+    .invest-hero-points li {
+      position: relative;
+      padding-left: 18px;
+      margin-bottom: 6px;
+    }
+
+    .invest-hero-points li::before {
+      content: "•";
+      position: absolute;
+      left: 4px;
+      top: 0;
+      color: var(--oro-soft);
+    }
+
+    .invest-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .invest-hero-note {
+      margin-top: 14px;
+      font-size: 0.8rem;
+      color: var(--grigio-medio);
+    }
+
+    .invest-hero-card {
+      border-radius: 26px;
+      background: radial-gradient(circle at top left,
+        rgba(163, 125, 81, 0.24),
+        rgba(0, 0, 0, 0.94));
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 32px 90px rgba(0, 0, 0, 0.95);
+      padding: 20px 18px;
+      font-size: 0.88rem;
+      color: var(--grigio-chiaro);
+    }
+
+    .invest-hero-card h3 {
+      font-size: 0.95rem;
+      margin-bottom: 8px;
+    }
+
+    .invest-hero-card ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .invest-hero-card li {
+      margin-bottom: 4px;
+    }
+
+    /* Metriche */
+    .invest-metrics {
+      padding-top: 30px;
+      padding-bottom: 60px;
+      background: radial-gradient(circle at top, #221214 0%, #050406 70%, #000000 100%);
+    }
+
+    .invest-metrics-grid {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .invest-metric-card {
+      border-radius: 22px;
+      background: rgba(0, 0, 0, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 16px 16px 14px;
+    }
+
+    .invest-metric-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--grigio-medio);
+      margin-bottom: 6px;
+    }
+
+    .invest-metric-main {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .invest-metric-sub {
+      font-size: 0.82rem;
+      color: var(--grigio-medio);
+    }
+
+    /* Sezioni testo + card */
+    .invest-section {
+      padding: 70px 20px;
+    }
+
+    .invest-section.alt {
+      background: radial-gradient(circle at top left, #171116 0%, #050406 55%, #000000 100%);
+    }
+
+    .invest-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: 32px;
+      align-items: flex-start;
+    }
+
+    .invest-inner.reverse {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    }
+
+    .invest-copy h2 {
+      font-size: 1.7rem;
+      margin-bottom: 12px;
+    }
+
+    .invest-copy p {
+      font-size: 0.95rem;
+      color: var(--grigio-medio);
+      line-height: 1.7;
+      margin-bottom: 12px;
+    }
+
+    .invest-copy ul {
+      list-style: none;
+      font-size: 0.9rem;
+      color: var(--grigio-medio);
+      margin-top: 8px;
+    }
+
+    .invest-copy li {
+      position: relative;
+      padding-left: 18px;
+      margin-bottom: 6px;
+    }
+
+    .invest-copy li::before {
+      content: "•";
+      position: absolute;
+      left: 4px;
+      top: 0;
+      color: var(--oro-soft);
+    }
+
+    .invest-card {
+      border-radius: 22px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: radial-gradient(circle at top,
+        rgba(163, 125, 81, 0.2),
+        rgba(0, 0, 0, 0.9));
+      padding: 18px 18px 16px;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.85);
+      font-size: 0.9rem;
+      color: var(--grigio-chiaro);
+    }
+
+    .invest-card h3 {
+      font-size: 1rem;
+      margin-bottom: 10px;
+    }
+
+    .invest-card-highlight {
+      border-color: var(--oro-soft);
+    }
+
+    /* Form contatto investitori */
+    .invest-contact {
+      padding: 70px 20px 90px;
+    }
+
+    .invest-contact-inner {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .invest-contact-header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .invest-contact-header h2 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+    }
+
+    .invest-contact-header p {
+      font-size: 0.95rem;
+      color: var(--grigio-medio);
+    }
+
+    .invest-form {
+      border-radius: 24px;
+      background: rgba(0, 0, 0, 0.75);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 20px 18px 18px;
+    }
+
+    .invest-form-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .invest-form .field textarea {
+      border-radius: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(0, 0, 0, 0.5);
+      padding: 10px 12px;
+      font-size: 0.9rem;
+      color: var(--bianco);
+      min-height: 120px;
+      resize: vertical;
+      outline: none;
+    }
+
+    .invest-form small {
+      font-size: 0.78rem;
+      color: var(--grigio-medio);
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .invest-form .btn {
+      margin-top: 4px;
+    }
+
+    .invest-contact-note {
+      margin-top: 12px;
+      font-size: 0.82rem;
+      color: var(--grigio-medio);
+      text-align: center;
+    }
+
+    @media (max-width: 960px) {
+      .invest-hero-inner {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .invest-inner,
+      .invest-inner.reverse {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .invest-form-row {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .invest-hero {
+        padding: 70px 16px 50px;
+      }
+      .invest-section,
+      .invest-section.alt {
+        padding: 60px 16px;
+      }
+      .invest-metrics {
+        padding: 40px 16px 50px;
+      }
+      .invest-metrics-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .invest-contact {
+        padding: 60px 16px 80px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+
+  <main>
+    <!-- HERO INVESTITORI -->
+    <section class="invest-hero">
+      <div class="invest-hero-inner">
+        <div>
+          <p class="invest-hero-tag">Investor Relations · HORO Group</p>
+          <h1>La prima infrastruttura di intelligenza artificiale dedicata ai saloni hair & beauty.</h1>
+          <p class="invest-hero-subtitle">
+            HORO AI trasforma il modo in cui i saloni prendono decisioni tecniche, commerciali e di gestione.
+            Un assistente SaaS in abbonamento, pensato per scalare in migliaia di saloni in Europa
+            con un modello ricorrente, margini alti e una community proprietaria.
+          </p>
+
+          <ul class="invest-hero-points">
+            <li>Verticale su un settore frammentato, ancora poco digitalizzato ma con alta capacità di spesa.</li>
+            <li>Prodotto già allineato a un posizionamento premium, brand HORO consolidato nel mondo professionale.</li>
+            <li>Roadmap chiara: AI tecnica, Academy, community e servizi B2B per brand e distributori.</li>
+          </ul>
+
+          <div class="invest-cta-row">
+            <a href="#" class="btn primary">Scarica l’Investor Deck (PDF)</a>
+            <a href="#contatto-investitori" class="btn ghost">Prenota un incontro con il team</a>
+          </div>
+
+          <p class="invest-hero-note">
+            Materiale di dettaglio (numeri, proiezioni, cap table) viene condiviso sotto NDA con investitori qualificati.
+          </p>
+        </div>
+
+        <aside class="invest-hero-card">
+          <h3>In sintesi</h3>
+          <ul>
+            <li><strong>Settore:</strong> SaaS B2B2C · Hair & Beauty · AI verticale</li>
+            <li><strong>Modello:</strong> abbonamento mensile / trimestrale / annuale</li>
+            <li><strong>Ticket medio:</strong> pensato per saloni premium e network di saloni</li>
+            <li><strong>Brand:</strong> ecosistema HORO (Cosmetics, AI, Academy, Agency)</li>
+            <li><strong>Use case:</strong> tecnica colore, marketing, gestione team, formazione continua</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- METRICHE / OPPORTUNITÀ -->
+    <section class="invest-metrics">
+      <div class="invest-metrics-grid">
+        <div class="invest-metric-card">
+          <p class="invest-metric-label">Opportunità di mercato</p>
+          <p class="invest-metric-main">Migliaia di saloni solo in Italia, milioni in Europa.</p>
+          <p class="invest-metric-sub">
+            Un settore abituato a investire in formazione, prodotti premium e consulenze,
+            ma ancora senza un “cervello digitale” verticalizzato sulla loro realtà.
+          </p>
+        </div>
+        <div class="invest-metric-card">
+          <p class="invest-metric-label">Modello di ricavi</p>
+          <p class="invest-metric-main">SaaS ricorrente ad alto margine.</p>
+          <p class="invest-metric-sub">
+            Abbonamenti scalabili per singoli saloni, gruppi e catene.
+            Potenziale di up-sell su Academy, servizi marketing e soluzioni enterprise per brand.
+          </p>
+        </div>
+        <div class="invest-metric-card">
+          <p class="invest-metric-label">Visione strategica</p>
+          <p class="invest-metric-main">Diventare lo standard AI del settore.</p>
+          <p class="invest-metric-sub">
+            HORO AI come layer intelligente integrato tra saloni, brand cosmetici, distributori e formazione,
+            con dati anonimi aggregati e insight di mercato.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROBLEMA / SOLUZIONE -->
+    <section class="invest-section">
+      <div class="invest-inner">
+        <div class="invest-copy">
+          <p class="section-eyebrow">Perché esiste HORO AI</p>
+          <h2>Il settore hair & beauty ha numeri importanti, ma decide ancora “a istinto”.</h2>
+          <p>
+            Il salone moderno vive una pressione crescente: clienti più esigenti, servizi tecnici complessi,
+            costi in aumento e team difficili da allineare. La maggior parte delle decisioni viene ancora presa
+            solo dall’esperienza del titolare, senza uno strumento che trasformi dati, casi passati e best practice
+            in risposte utilizzabili in tempo reale.
+          </p>
+          <p>
+            HORO AI nasce da qui: un assistente progettato “dal salone per il salone”, che risponde
+            a tre domande chiave, ogni giorno:
+          </p>
+          <ul>
+            <li><strong>Cosa faccio ora</strong> su questo caso colore / cliente complessa?</li>
+            <li><strong>Cosa comunico</strong> per riempire i giorni deboli e aumentare lo scontrino medio?</li>
+            <li><strong>Come gestisco</strong> team, prezzi, riunioni e formazione continua?</li>
+          </ul>
+        </div>
+
+        <aside class="invest-card invest-card-highlight">
+          <h3>Vantaggio competitivo</h3>
+          <p>
+            HORO non è una “AI generica” riadattata, ma nasce sopra un ecosistema già esistente:
+            prodotti professionali, formazione, consulenza e community. Questo ci permette di:
+          </p>
+          <ul>
+            <li>parlare la lingua reale dei parrucchieri, non quella dei manuali;</li>
+            <li>integrare casi pratici e procedure proprietarie nel modello;</li>
+            <li>offrire un’esperienza percepita come <strong>“assistente interno al salone”</strong> e non come tool anonimo.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- MODELLO DI BUSINESS / ROADMAP -->
+    <section class="invest-section alt">
+      <div class="invest-inner reverse">
+        <aside class="invest-card">
+          <h3>Roadmap strategica</h3>
+          <ul>
+            <li><strong>Fase 1 – Italia:</strong> consolidamento nei saloni indipendenti e nei network di alto livello.</li>
+            <li><strong>Fase 2 – Europa:</strong> localizzazione in lingue chiave e partnership con brand cosmetici.</li>
+            <li><strong>Fase 3 – Ecosistema:</strong> Academy nativa in-app, marketplace servizi marketing,
+              integrazioni gestionali e dati aggregati per brand.</li>
+            <li><strong>Fase 4 – Enterprise:</strong> soluzioni custom per grandi gruppi, franchising e multinazionali.</li>
+          </ul>
+        </aside>
+
+        <div class="invest-copy">
+          <p class="section-eyebrow">Business model</p>
+          <h2>Un SaaS verticale con più livelli di espansione.</h2>
+          <p>
+            L’attuale modello si basa su abbonamenti ricorrenti (mensile, trimestrale, annuale)
+            con ticket studiati per essere sostenibili per il singolo salone ma interessanti in ottica di
+            ARPU e LTV. La logica è chiara: partire dalla singola postazione, scalare al team,
+            espandere a più sedi, saloni affiliati, reti e brand.
+          </p>
+          <p>
+            Ogni abbonamento HORO AI apre spazio a revenue aggiuntive:
+          </p>
+          <ul>
+            <li>moduli avanzati per team e multi-sede;</li>
+            <li>contenuti formativi premium e percorsi Academy dedicati;</li>
+            <li>servizi marketing gestiti dalla nostra Agency verticale sui saloni;</li>
+            <li>progetti B2B per brand cosmetici che vogliono portare HORO AI nei loro clienti.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- COSA CERCHIAMO -->
+    <section class="invest-section" id="contatto-investitori">
+      <div class="invest-contact-inner">
+        <div class="invest-contact-header">
+          <p class="section-eyebrow">Partnership strategiche</p>
+          <h2>Cosa cerchiamo dagli investitori.</h2>
+          <p>
+            Non cerchiamo solo capitale, ma partner che comprendano il potenziale
+            di un vertical SaaS nel beauty e vogliano contribuire ad accelerare prodotto,
+            go-to-market e internazionalizzazione.
+          </p>
+        </div>
+
+        <!-- FORM CONTATTO INVESTITORI -->
+        <form class="invest-form">
+          <div class="invest-form-row">
+            <div class="field">
+              <label for="inv-name">Nome e cognome</label>
+              <input
+                type="text"
+                id="inv-name"
+                name="inv_name"
+                placeholder="Es. Maria Bianchi"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="inv-email">Email</label>
+              <input
+                type="email"
+                id="inv-email"
+                name="inv_email"
+                placeholder="Es. invest@fund.com"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="invest-form-row">
+            <div class="field">
+              <label for="inv-company">Società / Fondo</label>
+              <input
+                type="text"
+                id="inv-company"
+                name="inv_company"
+                placeholder="Es. Beauty Ventures SGR"
+              />
+            </div>
+            <div class="field">
+              <label for="inv-ticket">Ticket indicativo</label>
+              <input
+                type="text"
+                id="inv-ticket"
+                name="inv_ticket"
+                placeholder="Es. 100k – 500k"
+              />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="inv-message">Come possiamo creare valore insieme?</label>
+            <textarea
+              id="inv-message"
+              name="inv_message"
+              placeholder="Raccontaci chi sei, il focus del tuo fondo o della tua azienda e che tipo di collaborazione immagini con HORO AI."
+            ></textarea>
+          </div>
+
+          <small>
+            Il form è dimostrativo: collega l’invio al tuo sistema di mail o CRM preferito.
+            In alternativa, puoi scriverci direttamente a
+            <a href="mailto:investitori@horoai.com" style="color: var(--oro-soft); text-decoration: none;">
+              investitori@horoai.com
+            </a>.
+          </small>
+
+          <button type="submit" class="btn primary full">
+            Invia richiesta di contatto
+          </button>
+        </form>
+
+        <p class="invest-contact-note">
+          Dopo la tua richiesta ti contatteremo per condividere l’Investor Deck completo,
+          i dati di trazione aggiornati e valutare insieme la formula di collaborazione più adatta.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="mega-footer">
+    <div class="mega-footer-inner">
+      <!-- MENU A COLONNE -->
+      <div class="mega-footer-grid">
+        <!-- COLONNA 1 – CHI SIAMO -->
+        <div class="footer-column">
+          <h3 class="footer-heading">Chi siamo</h3>
+          <ul class="footer-menu">
+            <li><a href="missione.html">Missione</a></li>
+  <li><a href="manuale.html">Manuale aziendale</a></li>
+  <li><a href="lavora.html">Lavora con noi</a></li>
+  <li><a href="investitori.html">Investitori</a></li>
+            <li><a href="contattaci.html">Contattaci</a></li>
+          </ul>
+        </div>
+
+        <!-- COLONNA 2 – APP -->
+        <div class="footer-column">
+          <h3 class="footer-heading">App</h3>
+          <ul class="footer-menu">
+            <li><a href="#">HoroAI per Android</a></li>
+            <li><a href="#">HoroAI per iOS</a></li>
+            <li><a href="#">Horo AI Web</a></li>
+          </ul>
+        </div>
+
+        <!-- COLONNA 3 – AIUTO E SUPPORTO -->
+        <div class="footer-column">
+          <h3 class="footer-heading">Aiuto e supporto</h3>
+          <ul class="footer-menu">
+            <li><a href="faq.html">FAQ HoroAI</a></li>
+    <li><a href="supporto.html">Supporto</a></li>
+          </ul>
+        </div>
+
+        <!-- COLONNA 4 – PRIVACY E TERMINI -->
+        <div class="footer-column">
+          <h3 class="footer-heading">Privacy e termini</h3>
+          <ul class="footer-menu">
+            <li><a href="#">Linee guida della community</a></li>
+            <li><a href="#">Termini</a></li>
+            <li><a href="#">Privacy</a></li>
+          </ul>
+        </div>
+
+        <!-- COLONNA 5 – SOCIAL -->
+        <div class="footer-column">
+          <h3 class="footer-heading">Social</h3>
+          <ul class="footer-menu">
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">YouTube</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- RIGA FINALE -->
+      <div class="mega-footer-bottom">
+        <div>
+          <span class="mega-footer-brand">© 2025 HORO AI – HORO Cosmetics.</span><br />
+          <span class="mega-footer-note">Il cervello digitale del tuo salone.</span>
+        </div>
+
+        <div class="footer-store-logos">
+          <a href="#"><img src="assets/img/appstore.png" alt="App Store" /></a>
+          <a href="#"><img src="assets/img/googleplay.png" alt="Google Play" /></a>
+          <a href="#"><img src="assets/img/webapp.png" alt="Web App" /></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script navbar / menu mobile -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
