@@ -1763,6 +1763,317 @@ h3 {
   }
 }
 /* =========================================
+   WAITLIST PRIVATA – LANDING LEAD CALDI
+========================================= */
+
+.waitlist-hero {
+  padding-top: 80px;
+  padding-bottom: 90px;
+}
+
+.waitlist-shell {
+  border-radius: 32px;
+  background: radial-gradient(
+      circle at top left,
+      rgba(163, 125, 81, 0.26),
+      rgba(0, 0, 0, 0.96)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 32px 90px rgba(0, 0, 0, 0.95);
+  padding: 28px 26px 26px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* glow soft sopra il pannello */
+.waitlist-shell::before {
+  content: "";
+  position: absolute;
+  inset: -40%;
+  background: radial-gradient(
+      circle at top,
+      rgba(255, 255, 255, 0.09),
+      transparent 60%
+  );
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.waitlist-layout {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 32px;
+  align-items: flex-start;
+  z-index: 1;
+}
+
+/* COPY SINISTRA */
+
+.waitlist-copy h1 {
+  margin-bottom: 16px;
+}
+
+.waitlist-highlight {
+  margin-top: 18px;
+  padding: 12px 14px 10px;
+  border-radius: 18px;
+  background: rgba(0, 0, 0, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 0.9rem;
+  color: var(--grigio-medio);
+}
+
+.waitlist-highlight ul {
+  list-style: none;
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.waitlist-highlight li {
+  position: relative;
+  padding-left: 16px;
+}
+
+.waitlist-highlight li::before {
+  content: "•";
+  position: absolute;
+  left: 4px;
+  top: 0;
+  color: var(--oro-soft);
+}
+
+.waitlist-badges {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.waitlist-badges span {
+  font-size: 0.78rem;
+  padding: 7px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--grigio-medio);
+}
+
+/* Step laterali */
+
+.waitlist-steps {
+  margin-top: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.wait-step {
+  display: flex;
+  gap: 10px;
+}
+
+.wait-step-number {
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--oro), var(--accent-rosa));
+  color: #20160a;
+  font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+  flex-shrink: 0;
+}
+
+.wait-step h3 {
+  font-size: 0.9rem;
+  margin-bottom: 2px;
+}
+
+.wait-step p {
+  font-size: 0.82rem;
+  color: var(--grigio-medio);
+}
+
+/* FORM DESTRA */
+
+.waitlist-form-col {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.waitlist-form-card {
+  border-radius: 24px;
+  background: rgba(0, 0, 0, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  padding: 16px 16px 14px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.8);
+}
+
+.waitlist-form-header h2 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+.waitlist-form-header p {
+  font-size: 0.86rem;
+  color: var(--grigio-medio);
+}
+
+.waitlist-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: var(--grigio-chiaro);
+  margin-bottom: 8px;
+}
+
+/* Select & textarea allineati allo stile input */
+
+.waitlist-select {
+  width: 100%;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(0, 0, 0, 0.5);
+  padding: 9px 12px;
+  font-size: 0.9rem;
+  color: var(--bianco);
+  outline: none;
+  appearance: none;
+}
+
+.waitlist-select option {
+  color: #000;
+}
+
+.waitlist-textarea {
+  width: 100%;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(0, 0, 0, 0.5);
+  padding: 9px 12px;
+  font-size: 0.9rem;
+  color: var(--bianco);
+  outline: none;
+  resize: vertical;
+}
+
+.waitlist-textarea::placeholder {
+  color: var(--grigio-medio);
+}
+
+.waitlist-consent {
+  margin-top: 4px;
+}
+
+.waitlist-privacy {
+  margin-top: 6px;
+}
+
+.waitlist-btn {
+  margin-top: 10px;
+}
+
+.waitlist-note {
+  margin-top: 10px;
+  font-size: 0.78rem;
+  color: var(--grigio-medio);
+}
+
+/* Box fiducia sotto al form */
+
+.waitlist-trust {
+  border-radius: 18px;
+  padding: 12px 12px 10px;
+  background: rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 0.82rem;
+  color: var(--grigio-medio);
+}
+
+.waitlist-trust p {
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.waitlist-trust ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.waitlist-trust li {
+  position: relative;
+  padding-left: 14px;
+}
+
+.waitlist-trust li::before {
+  content: "•";
+  position: absolute;
+  left: 3px;
+  top: 0;
+  color: var(--oro-soft);
+}
+
+/* RESPONSIVE WAITLIST */
+
+@media (max-width: 960px) {
+  .waitlist-hero {
+    padding: 70px 16px 80px;
+  }
+
+  .waitlist-shell {
+    padding: 22px 18px 20px;
+    border-radius: 26px;
+  }
+
+  .waitlist-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 26px;
+  }
+
+  .waitlist-form-col {
+    order: 1;
+  }
+
+  .waitlist-copy {
+    order: 2;
+  }
+}
+
+@media (max-width: 640px) {
+  .waitlist-hero {
+    padding: 60px 16px 70px;
+  }
+
+  .waitlist-badges {
+    flex-direction: column;
+  }
+
+  .waitlist-shell {
+    padding: 20px 14px 18px;
+  }
+
+  .waitlist-form-card {
+    padding: 14px 12px 12px;
+  }
+}
+
+/* =========================================
    THANK YOU PAGE – VERSIONE WOW
 ========================================= */
 
